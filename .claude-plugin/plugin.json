@@ -1,0 +1,16 @@
+{
+  "name": "mac-skills",
+  "version": "0.1.0",
+  "description": "Small agent skills that clean a Mac with Mole: see what fills the disk, preview, ask, then clean.",
+  "author": { "name": "tranphuocloc070699", "url": "https://github.com/tranphuocloc070699" },
+  "repository": "https://github.com/tranphuocloc070699/mac-skills",
+  "license": "MIT",
+  "keywords": ["macos", "mole", "cleanup", "disk-space", "skills"],
+  "skills": [
+    "./skills/setup/setup-mole",
+    "./skills/inspect/disk-usage",
+    "./skills/cleanup/clean-mac",
+    "./skills/cleanup/uninstall-app",
+    "./skills/cleanup/keep-folder"
+  ]
+}

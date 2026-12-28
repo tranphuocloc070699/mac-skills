@@ -1,0 +1,3 @@
+interface:
+  display_name: "Keep Folder"
+  short_description: "Protect a folder from cleaning"

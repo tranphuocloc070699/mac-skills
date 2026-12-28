@@ -1,0 +1,3 @@
+interface:
+  display_name: "Uninstall App"
+  short_description: "Remove an app and its leftover files"

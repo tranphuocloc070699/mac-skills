@@ -1,0 +1,14 @@
+{
+  "name": "mac-skills",
+  "owner": { "name": "tranphuocloc070699", "url": "https://github.com/tranphuocloc070699" },
+  "description": "Agent skills that clean a Mac with Mole.",
+  "plugins": [
+    {
+      "name": "mac-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "See what fills your disk, preview, ask, then clean. Uses Mole.",
+      "category": "productivity"
+    }
+  ]
+}
